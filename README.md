@@ -8,10 +8,12 @@
 [![Hackatime Heatmap](https://heatmap.shymike.dev?id=801&timezone=Asia%2FJakarta&cell_size=8&padding=4&rounding=40&labels=true&theme=catppuccin_dark)](https://heatmap.shymike.dev?id=801&timezone=Asia%2FJakarta&cell_size=8&padding=4&rounding=40&labels=true&theme=catppuccin_dark&standalone=true)
 
 <!--RECENT_ACTIVITY:last_update-->
-###### Activities @ 2nd December, 2026
+###### Activities @ 3rd December, 2026
 <!--RECENT_ACTIVITY:last_update_end-->
 
 <!--RECENT_ACTIVITY:start-->
+- ![changes_approved](https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/ApprovedChanges.svg) [#112](https://github.com/partofmyid/register/pull/112#pullrequestreview-6171432359) **|** [partofmyid/register](https://github.com/partofmyid/register)<br>
+- ![changes_approved](https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/ApprovedChanges.svg) [#111](https://github.com/partofmyid/register/pull/111#pullrequestreview-6171415460) **|** [partofmyid/register](https://github.com/partofmyid/register)<br>
 - ![comments](https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/Comment.svg) [#110](https://github.com/partofmyid/register/pull/110#discussion_r4753654680) **|** [partofmyid/register](https://github.com/partofmyid/register)<br>
 - ![comments](https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/Comment.svg) [#110](https://github.com/partofmyid/register/pull/110#discussion_r4753648518) **|** [partofmyid/register](https://github.com/partofmyid/register)<br>
 - ![changes_requested](https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/RequestedChanges.svg) [#110](https://github.com/partofmyid/register/pull/110#pullrequestreview-6130687724) **|** [partofmyid/register](https://github.com/partofmyid/register)<br>
@@ -20,6 +22,4 @@
 - ![new_star](https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/StarredRepositoryYellow.svg) [Donkasem55/hol](https://github.com/Donkasem55/hol)<br>
 - ![comments](https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/Comment.svg) [#109](https://github.com/partofmyid/register/pull/109#issuecomment-7151970674) **|** [partofmyid/register](https://github.com/partofmyid/register)<br>
 - ![pr_closed](https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/PullRequestClosed.svg) [#109](undefined) **|** [partofmyid/register](https://github.com/partofmyid/register)<br>
-- ![new_star](https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/StarredRepositoryYellow.svg) [kaif-00z/brave-origin-windows-unlocker](https://github.com/kaif-00z/brave-origin-windows-unlocker)<br>
-- ![new_star](https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/StarredRepositoryYellow.svg) [IainKay/ram-altman](https://github.com/IainKay/ram-altman)<br>
 <!--RECENT_ACTIVITY:end-->
